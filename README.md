@@ -120,6 +120,12 @@ Cada skill contiene su archivo de instrucciones estandarizado `SKILL.md`, sus re
 | **`gsd-docs-update`** | Generate or update project documentation verified against the codebase. | [gsd-core](https://github.com/open-gsd/gsd-core) | [Ver README](./skills/gsd-docs-update/README.md) |
 | **`gsd-autonomous`** | Run all remaining phases autonomously — discuss→plan→execute per phase. | [gsd-core](https://github.com/open-gsd/gsd-core) | [Ver README](./skills/gsd-autonomous/README.md) |
 
+### 📂 Architecture, Diagrams & Visualization
+
+| Skill | Descripción Breve | Fuente / Autor | Documentación |
+| :--- | :--- | :--- | :--- |
+| **`archify`** | Compila especificaciones JSON-IR y evidencia de repositorios en diagramas interactivos HTML/SVG 100% offline (architecture, workflow, sequence, dataflow, lifecycle, erd, class, tree, timeline, waterfall). | [tt-a1i/archify](https://github.com/tt-a1i/archify) | [Ver README](./skills/archify/README.md) |
+
 ---
 
 ## 🚀 Cómo Usar e Instalar estos Skills
